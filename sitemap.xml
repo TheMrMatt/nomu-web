@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nomu.wtf/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://nomu.wtf/privacidad</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://nomu.wtf/terminos</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://nomu.wtf/soporte</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://nomu.wtf/</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/"/><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://nomu.wtf/es/</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/"/><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nomu.wtf/privacy</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/privacy"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/privacidad"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/privacy"/><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://nomu.wtf/es/privacidad</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/privacy"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/privacidad"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/privacy"/><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://nomu.wtf/terms</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/terms"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/terminos"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/terms"/><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://nomu.wtf/es/terminos</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/terms"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/terminos"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/terms"/><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://nomu.wtf/support</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/support"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/soporte"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/support"/><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://nomu.wtf/es/soporte</loc><xhtml:link rel="alternate" hreflang="en" href="https://nomu.wtf/support"/><xhtml:link rel="alternate" hreflang="es" href="https://nomu.wtf/es/soporte"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nomu.wtf/support"/><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>
